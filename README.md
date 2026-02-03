@@ -25,39 +25,6 @@ Tampermonkey userscript that strips Reels, Meta AI widgets, Video/Gaming nav but
 4. Save with **Ctrl+S**.
 5. Visit facebook.com — blocked elements are removed automatically.
 
----
-
-## Deploy to GitHub
-
-```bash
-git clone https://github.com/YOUR_USERNAME/fb-reels-blocker.git
-cd fb-reels-blocker
-```
-
-Place files so the repo root looks like this:
-
-```
-fb-reels-blocker/
-├── fb-reels-blocker.user.js
-└── README.md
-```
-
-```bash
-git add .
-git commit -m "initial commit"
-git push origin main
-```
-
-Once pushed, the raw script URL will be:
-
-```
-https://raw.githubusercontent.com/YOUR_USERNAME/fb-reels-blocker/main/fb-reels-blocker.user.js
-```
-
-Anyone can install it by opening that URL directly in a browser with Tampermonkey active — Tampermonkey will intercept `.user.js` URLs and offer to install automatically.
-
----
-
 ## Configuration
 
 All toggles are at the top of the script:
